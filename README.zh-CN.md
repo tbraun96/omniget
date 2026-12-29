@@ -17,9 +17,11 @@
 
 <p align="center">
   <a href="README.md">English</a>
+  · <b>简体中文</b>
+  · <a href="README.ja.md">日本語</a>
+  · <a href="README.es.md">Español</a>
   · <a href="README.pt-BR.md">Português (Brasil)</a>
   · <a href="README.ru.md">Русский</a>
-  · <b>简体中文</b>
 </p>
 
 <p align="center">
@@ -59,7 +61,7 @@
 <p align="center"><a href="#控制另一台电脑"><b>了解使用方法 →</b></a></p>
 
 <p align="center">
-  这是 OmniGet 原版。官方版本只来自本仓库和 <a href="https://getomniget.com">getomniget.com</a>。详见<a href="#官方渠道">官方渠道</a>。
+  这是 OmniGet 原版。官方版本只来自本仓库和 <a href="https://getomniget.com/zh/">getomniget.com</a>。详见<a href="https://getomniget.com/zh/security">安全验证</a>和<a href="#官方渠道">官方渠道</a>。
 </p>
 
 <p align="center">
@@ -67,6 +69,7 @@
   <a href="https://github.com/tonhowtf/omniget/releases"><img src="https://img.shields.io/github/downloads/tonhowtf/omniget/total?style=flat-square&color=2AA845" alt="GitHub 下载量" /></a>
   <a href="https://github.com/tonhowtf/omniget/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/tonhowtf/omniget/ci.yml?branch=main&style=flat-square&label=CI" alt="CI 状态" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-2AA845?style=flat-square" alt="许可证 GPL-3.0" /></a>
+  <a href="https://scorecard.dev/viewer/?uri=github.com/tonhowtf/omniget"><img src="https://api.scorecard.dev/projects/github.com/tonhowtf/omniget/badge?style=flat-square" alt="OpenSSF Scorecard" /></a>
   <a href="https://discord.gg/jgdxyPy7Vn"><img src="https://img.shields.io/badge/chat-community-5865F2?style=flat-square" alt="社区聊天" /></a>
 </p>
 
@@ -157,7 +160,7 @@ OmniGet 不破解验证码，也不绕过登录。页面需要你本人时，智
 
 - **只在本地。** 服务器监听 `127.0.0.1`，拒绝来自网页的请求。
 - **每个工具一个令牌。** 每个连接都有自己的令牌。撤销其中一个，不影响其他连接。
-- **点击的是你，不是智能体。** 新连接、清理以及写入你 Telegram 账号的任何操作，都在 OmniGet 窗口里等你确认。开启**先询问我**后，在你其他账号上发送消息和发布内容也要等你确认；该选项默认关闭。智能体永远不能批准自己的请求。
+- **点击的是你，不是智能体。** 新连接、清理以及写入你 Telegram 账号的任何操作，都在 OmniGet 窗口里等你确认。开启**先问我**后，在你其他账号上发送消息和发布内容也要等你确认；该选项默认关闭。智能体永远不能批准自己的请求。
 - **没有你，谁也进不了你的电脑。** 远程访问默认关闭，只在你的局域网内工作，并且需要你的同意、你的密码或你给过的权限。你能看到对方做了什么，点一下就能停止。
 - **机密留在原地。** Cookie、令牌和密钥绝不会返回给智能体。
 - **没有账号，也不收集**你下载了什么。OmniGet 只在这些情况下联网：访问你要的网站、检查更新、连接你配置的模型提供商。
@@ -314,6 +317,7 @@ OmniGet 只在以下地方发布，别处没有：
 |---|---|
 | **源代码和发布版本** | [github.com/tonhowtf/omniget](https://github.com/tonhowtf/omniget) |
 | **官网和下载** | [getomniget.com](https://getomniget.com)，中文站：[getomniget.com/zh/](https://getomniget.com/zh/) |
+| **安全验证与 SHA-256** | [getomniget.com/zh/security](https://getomniget.com/zh/security) |
 | **Homebrew** | `tonhowtf/tap` |
 | **社区** | [getomniget.com/community](https://getomniget.com/community) |
 | **作者** | Antonio Leandro：[GitHub](https://github.com/tonhowtf) · [Instagram](https://www.instagram.com/tonhowtf/) · [X](https://x.com/tonhowtf) |
@@ -353,7 +357,15 @@ Free code signing provided by [SignPath.io](https://about.signpath.io/), certifi
 
 基于 [yt-dlp](https://github.com/yt-dlp/yt-dlp)、[FFmpeg](https://ffmpeg.org/)、[gallery-dl](https://github.com/mikf/gallery-dl)、[aria2](https://aria2.github.io/)、[librqbit](https://github.com/ikatson/rqbit)、[grammers](https://github.com/Lonami/grammers)、[whisper.cpp](https://github.com/ggml-org/whisper.cpp)、[Tauri](https://tauri.app) 和 [Svelte](https://svelte.dev) 构建。完整列表和许可证见 [THIRD_PARTY.md](THIRD_PARTY.md)。
 
-支持方：[Greptile](https://www.greptile.com) · [Icons8](https://icons8.com) · [LowPing](https://www.lowping.com.br) · [SignPath Foundation](https://signpath.org) · [Weblate](https://weblate.org)。
+支持方：[Greptile](https://www.greptile.com) · [Icons8](https://icons8.com) · [LowPing](https://www.lowping.com.br) · [SignPath Foundation](https://signpath.org) · [TestingBot](https://testingbot.com) · [Weblate](https://weblate.org)。
+
+This project is tested with BrowserStack
+
+我们已申请的开源支持计划：[Snyk](https://snyk.io) · [BugSnag](https://www.bugsnag.com)。
+
+<p align="center">
+  <a href="https://www.bugsnag.com"><img src="assets/readme/bugsnag.svg" alt="BugSnag" height="40" /></a>
+</p>
 
 <p align="center">
   <img src="assets/readme/loop-install.webp" alt="OmniGet 的吉祥物 Loop 递出一个带绿色对勾的橙色包裹" width="420" />
@@ -362,5 +374,5 @@ Free code signing provided by [SignPath.io](https://about.signpath.io/), certifi
 Loop 是 OmniGet 的吉祥物。欢迎创作同人图；原始美术作品不得用于商业用途，也不得修改后再分发。
 
 <p align="center">
-  <a href="https://getomniget.com/download"><b>下载 OmniGet</b></a> · <a href="https://getomniget.com">getomniget.com</a> · <a href="LICENSE">GPL-3.0</a> · 作者：<a href="https://tonho.wtf/zh/projetos/omniget">Antonio Leandro</a> · <a href="https://www.instagram.com/tonhowtf/">Instagram 上的 @tonhowtf</a>
+  <a href="https://getomniget.com/zh/download"><b>下载 OmniGet</b></a> · <a href="https://getomniget.com/zh/">getomniget.com</a> · <a href="LICENSE">GPL-3.0</a> · 作者：<a href="https://tonho.wtf/zh/projetos/omniget">Antonio Leandro</a> · <a href="https://www.instagram.com/tonhowtf/">Instagram 上的 @tonhowtf</a>
 </p>

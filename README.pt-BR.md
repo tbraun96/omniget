@@ -17,9 +17,11 @@
 
 <p align="center">
   <a href="README.md">English</a>
+  · <a href="README.zh-CN.md">简体中文</a>
+  · <a href="README.ja.md">日本語</a>
+  · <a href="README.es.md">Español</a>
   · <b>Português (Brasil)</b>
   · <a href="README.ru.md">Русский</a>
-  · <a href="README.zh-CN.md">简体中文</a>
 </p>
 
 <p align="center">
@@ -59,7 +61,7 @@
 <p align="center"><a href="#controlar-outro-pc"><b>Veja como funciona →</b></a></p>
 
 <p align="center">
-  Este é o OmniGet original. As versões oficiais saem só deste repositório e de <a href="https://getomniget.com/pt">getomniget.com</a>. Veja os <a href="#canais-oficiais">canais oficiais</a>.
+  Este é o OmniGet original. As versões oficiais saem só deste repositório e de <a href="https://getomniget.com/pt">getomniget.com</a>. Veja a <a href="https://getomniget.com/security">verificação de segurança</a> e os <a href="#canais-oficiais">canais oficiais</a>.
 </p>
 
 <p align="center">
@@ -67,6 +69,7 @@
   <a href="https://github.com/tonhowtf/omniget/releases"><img src="https://img.shields.io/github/downloads/tonhowtf/omniget/total?style=flat-square&color=2AA845" alt="Downloads no GitHub" /></a>
   <a href="https://github.com/tonhowtf/omniget/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/tonhowtf/omniget/ci.yml?branch=main&style=flat-square&label=CI" alt="Estado do CI" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-2AA845?style=flat-square" alt="Licença GPL-3.0" /></a>
+  <a href="https://scorecard.dev/viewer/?uri=github.com/tonhowtf/omniget"><img src="https://api.scorecard.dev/projects/github.com/tonhowtf/omniget/badge?style=flat-square" alt="OpenSSF Scorecard" /></a>
   <a href="https://discord.gg/jgdxyPy7Vn"><img src="https://img.shields.io/badge/chat-community-5865F2?style=flat-square" alt="Chat da comunidade" /></a>
 </p>
 
@@ -314,6 +317,7 @@ O OmniGet é publicado nestes lugares e em nenhum outro:
 |---|---|
 | **Código-fonte e releases** | [github.com/tonhowtf/omniget](https://github.com/tonhowtf/omniget) |
 | **Site e downloads** | [getomniget.com](https://getomniget.com) |
+| **Segurança e verificação SHA-256** | [getomniget.com/security](https://getomniget.com/security) |
 | **Homebrew** | `tonhowtf/tap` |
 | **Comunidade** | [getomniget.com/community](https://getomniget.com/community) |
 | **Autor** | Antonio Leandro: [GitHub](https://github.com/tonhowtf) · [Instagram](https://www.instagram.com/tonhowtf/) · [X](https://x.com/tonhowtf) |
@@ -353,7 +357,15 @@ Assinatura de código gratuita fornecida pela [SignPath.io](https://about.signpa
 
 Feito sobre [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg](https://ffmpeg.org/), [gallery-dl](https://github.com/mikf/gallery-dl), [aria2](https://aria2.github.io/), [librqbit](https://github.com/ikatson/rqbit), [grammers](https://github.com/Lonami/grammers), [whisper.cpp](https://github.com/ggml-org/whisper.cpp), [Tauri](https://tauri.app) e [Svelte](https://svelte.dev). A lista completa, com as licenças, está no [THIRD_PARTY.md](THIRD_PARTY.md).
 
-Apoiado por [Greptile](https://www.greptile.com) · [Icons8](https://icons8.com) · [LowPing](https://www.lowping.com.br) · [SignPath Foundation](https://signpath.org) · [Weblate](https://weblate.org).
+Apoiado por [Greptile](https://www.greptile.com) · [Icons8](https://icons8.com) · [LowPing](https://www.lowping.com.br) · [SignPath Foundation](https://signpath.org) · [TestingBot](https://testingbot.com) · [Weblate](https://weblate.org).
+
+This project is tested with BrowserStack
+
+Programas open source aos quais nos candidatamos: [Snyk](https://snyk.io) · [BugSnag](https://www.bugsnag.com).
+
+<p align="center">
+  <a href="https://www.bugsnag.com"><img src="assets/readme/bugsnag.svg" alt="BugSnag" height="40" /></a>
+</p>
 
 <p align="center">
   <img src="assets/readme/loop-install.webp" alt="Loop, o mascote do OmniGet, entrega um pacote laranja com um visto verde" width="420" />

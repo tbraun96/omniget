@@ -17,9 +17,11 @@
 
 <p align="center">
   <b>English</b>
+  · <a href="README.zh-CN.md">简体中文</a>
+  · <a href="README.ja.md">日本語</a>
+  · <a href="README.es.md">Español</a>
   · <a href="README.pt-BR.md">Português (Brasil)</a>
   · <a href="README.ru.md">Русский</a>
-  · <a href="README.zh-CN.md">简体中文</a>
 </p>
 
 <p align="center">
@@ -59,7 +61,7 @@
 <p align="center"><a href="#control-another-pc"><b>See how it works →</b></a></p>
 
 <p align="center">
-  This is the original OmniGet. Official builds come only from this repository and <a href="https://getomniget.com">getomniget.com</a>. See <a href="#official-channels">official channels</a>.
+  This is the original OmniGet. Official builds come only from this repository and <a href="https://getomniget.com">getomniget.com</a>. See <a href="https://getomniget.com/security">security verification</a> and <a href="#official-channels">official channels</a>.
 </p>
 
 <p align="center">
@@ -313,6 +315,7 @@ OmniGet is published in these places and nowhere else:
 |---|---|
 | **Source code and releases** | [github.com/tonhowtf/omniget](https://github.com/tonhowtf/omniget) |
 | **Website and downloads** | [getomniget.com](https://getomniget.com) |
+| **Security and SHA-256 verification** | [getomniget.com/security](https://getomniget.com/security) |
 | **Homebrew** | `tonhowtf/tap` |
 | **Community** | [getomniget.com/community](https://getomniget.com/community) |
 | **Author** | Antonio Leandro: [GitHub](https://github.com/tonhowtf) · [Instagram](https://www.instagram.com/tonhowtf/) · [X](https://x.com/tonhowtf) |
